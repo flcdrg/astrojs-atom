@@ -83,7 +83,7 @@ jobs:
 
           printenv | sort
 
-      - uses: release-drafter/release-drafter@v7
+      - uses: release-drafter/release-drafter@v8
         id: create_release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
