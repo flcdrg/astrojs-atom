@@ -33,13 +33,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v7
+      - uses: pnpm/setup@v3
         if: matrix.language == 'typescript'
         with:
-          node-version-file: package.json
-
-      - uses: pnpm/action-setup@v6
-        if: matrix.language == 'typescript'
+          runtime: node@lts
 
       - name: Initialize CodeQL (TypeScript)
         if: matrix.language == 'typescript'
